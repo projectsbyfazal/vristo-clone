@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Albert+Sans:ital,wght@0,100..900;1,100..900&family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Nunito Sans;
+  text-decoration: none;
+}
+.public-bg {
+  background-image: url("./assets/images/bg-image.png");
+  min-height: 100vh;
+  background-size: cover;
+  background-position: center;
+  padding: 61px 8px;
+}
+
+.public-heading {
+  margin-bottom: 50px;
+  h1 {
+    font-weight: 800;
+    font-style: ExtraBold;
+    font-size: 36px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: #4361ee;
+    margin-bottom: 14px;
+  }
+
+  p {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #888ea8;
+  }
+}
+
+/* form */
+.form-field {
+  margin-bottom: 18px;
+  label {
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    color: #0e1726;
+  }
+  > div {
+    margin-top: 8px;
+    position: relative;
+
+    input {
+      width: 100%;
+      height: 38px;
+      border-radius: 6px;
+      border: 1px solid #e0e6ed;
+      background: #ffffff;
+      padding: 0 18px 0 38px;
+
+      ::placeholder {
+        font-weight: 600;
+        font-style: SemiBold;
+        font-size: 14px;
+        line-height: 100%;
+        letter-spacing: 0%;
+        color: #888ea8;
+      }
+    }
+    input:focus {
+      outline: 2px solid #4361ee;
+    }
+
+    svg {
+      position: absolute;
+      left: 16px;
+      top: 10px;
+      width: 18px;
+      height: 18px;
+      color: #888ea8;
+    }
+  }
+}
+
+.subscribe-checkbox {
+  padding: 5px 0;
+  input {
+    transform: scale(1.1);
+    border: 2px solid #e0e6ed;
+    accent-color: #4361ee;
+  }
+  label {
+    font-weight: 600;
+    font-style: SemiBold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: #888ea8;
+  }
+}
+
+.submit-button {
+  margin-top: 18px;
+  button {
+    width: 100%;
+    height: 38px;
+    border-radius: 6px;
+    background: linear-gradient(90deg, #ef1262 0%, #4361ee 100%);
+    box-shadow: 0px 10px 20px -10px #4361ee70;
+    border: none;
+    font-weight: 600;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #ffffff;
+    transition: all 0.3s;
+
+    &:hover {
+      background: linear-gradient(90deg, #4361ee 0%, #ef1262 100%);
+      opacity: 0.8;
+    }
+  }
+}
+
+.line-separator {
+  position: relative;
+  /* height: 2px; */
+  display: flex;
+  justify-content: center;
+  margin: 40px auto;
+  div {
+    background-color: #ffffff;
+    color: #888ea8;
+    padding: 3px 10px;
+    text-align: center;
+    font-weight: 700;
+    font-style: Bold;
+    font-size: 14px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    position: relative;
+    z-index: 2;
+  }
+}
+.line-separator::after {
+  content: "";
+  display: block;
+  height: 1px;
+  width: 100%;
+  background-color: #e0e6ed;
+  position: absolute;
+  top: calc(50% - 0.5px);
+  left: 0;
+  z-index: 1;
+}
+
+.social-icons {
+  a {
+    width: 32px;
+    height: 32px;
+    opacity: 1;
+    border-radius: 50px;
+    background: linear-gradient(142.36deg, #ef1262 14.48%, #4361ee 81.78%);
+    font-size: 18px;
+    color: #ffffff;
+    display: grid;
+    place-items: center;
+  }
+}
+
+.account-text {
+  font-weight: 400;
+  font-style: Regular;
+  font-size: 14px;
+  line-height: 100%;
+  letter-spacing: 0px;
+  vertical-align: middle;
+  margin-top: 70px;
+  color: #0e1726;
+  a {
+    color: #4361ee;
+    text-transform: uppercase;
+    font-weight: 700;
+  }
+}
+
+.common-card {
+  padding: 20px;
+  background-color: #ffffff;
+  box-shadow: 0px 4px 6px 0px #10182808;
+  border-radius: 6px;
+
+  .common-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+  }
+
+  h6 {
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 100%;
+    letter-spacing: 0%;
+  }
+}
+
+@media (width<= 1000px) {
+  .public-heading {
+    margin-bottom: 40px;
+    h1 {
+      font-weight: 700;
+      font-size: 28px;
+    }
+  }
+}
