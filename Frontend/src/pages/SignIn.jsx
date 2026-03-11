@@ -9,6 +9,7 @@ import { Link, useNavigate } from 'react-router-dom'
 import tapectLogo from "../assets/images/tapect-logo.svg"
 import loginImage from "../assets/images/login-image.png"
 import toast from 'react-hot-toast'
+import LanguageFlag from '../components/LanguageFlag'
 
 const SignIn = () => {
 
@@ -158,6 +159,8 @@ const SignIn = () => {
 
           </form>
         </div>
+
+        <LanguageFlag />
       </div>
     </section>
   )

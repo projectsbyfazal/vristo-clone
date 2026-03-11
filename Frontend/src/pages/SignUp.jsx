@@ -7,6 +7,7 @@ import { HiMiniUser } from 'react-icons/hi2'
 import { FaFacebook, FaGoogle, FaInstagram, FaTwitter } from 'react-icons/fa'
 import { Link, useNavigate } from 'react-router-dom'
 import toast from 'react-hot-toast'
+import LanguageFlag from '../components/LanguageFlag'
 
 const SignUp = () => {
 
@@ -155,6 +156,9 @@ const SignUp = () => {
               Already have an account ? <Link to={"/sign-in"}>SIGN IN</Link>
             </div>
           </form>
+
+          <LanguageFlag />
+
         </div>
       </div>
     </section>

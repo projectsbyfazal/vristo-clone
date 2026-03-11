@@ -164,7 +164,7 @@
 
 .profile-dropdown {
   position: absolute;
-  width: 150px;
+  width: 200px;
   top: 99%;
   right: 0;
   background-color: #f2f2f2;
@@ -181,8 +181,13 @@
     svg {
       color: red;
     }
+
+    &:hover{
+      background-color: #FFFFFF;
+    }
   }
   display: none;
+
 }
 
 .profile-logout-dropdown:hover .profile-dropdown {

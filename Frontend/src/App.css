@@ -212,6 +212,32 @@
   }
 }
 
+.lang-flag {
+  width: 92px;
+  height: 38px;
+  position: absolute;
+  top: 42px;
+  right: 50px;
+  border-radius: 8px;
+  border: 1px solid #888ea84d;
+  padding: 6px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  cursor: pointer;
+  user-select: none;
+
+  > span {
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0px;
+    vertical-align: middle;
+    color: #888ea8;
+  }
+}
+
 @media (width<= 1000px) {
   .public-heading {
     margin-bottom: 40px;
